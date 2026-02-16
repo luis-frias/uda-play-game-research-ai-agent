@@ -43,5 +43,5 @@ class ShortTermMemory:
             for sid in self.sessions:
                 self.sessions[sid] = []
         else:
-            self._validate_session(session_id)
+            self.create_session(session_id)
             self.sessions[session_id] = []
